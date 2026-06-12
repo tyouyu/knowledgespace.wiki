@@ -4,7 +4,7 @@
 
 **一、网络环境准备**
 
-首先需要准备一个稳定的网络环境。我这次使用的是 [[Shadowsocks 服务](https://link.zhihu.com/?target=https%3A//secure.shadowsocks.au/)](https://link.zhihu.com/?target=https%3A//secure.shadowsocks.au/)：
+首先需要准备一个稳定的网络环境。我这次使用的是 [[Shadowsocks 服务](https://secure.shadowsocks.au/)：
 
 购买完成后，后台会生成一个包含密钥信息的配置文件 URL，也就是常说的订阅链接。这个链接非常关键，后续需要导入到代理客户端中。
 
@@ -23,7 +23,7 @@
 
 网络连接正常后，下一步是注册 ChatGPT 账号。
 
-注册完成并成功登录后，再进行 ChatGPT Plus 的开通。我这次使用的是以下网站购买 [[Plus 充值卡密](https://link.zhihu.com/?target=https%3A//yiaigptbingo.top/)](https://link.zhihu.com/?target=https%3A//yiaigptbingo.top/)
+注册完成并成功登录后，再进行 ChatGPT Plus 的开通。我这次使用的是以下网站购买 [[Plus 充值卡密](https://yiaigptbingo.top/)](https://yiaigptbingo.top/)
 
 具体流程如下：
 
